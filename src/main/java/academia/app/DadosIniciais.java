@@ -18,7 +18,7 @@ public final class DadosIniciais {
             return;
         }
 
-        Instrutor instrutor = academia.getInstrutorService().cadastrar("Carlos Souza", "000001-G/RN", "Manha", "1234");
+        Instrutor instrutor = academia.getInstrutorService().cadastrar("Carlos Souza", "1111", "Manha", "1234");
 
         Plano mensal = academia.getPlanoService().cadastrar("Mensal", 1, 99.90);
         academia.getPlanoService().cadastrar("Trimestral", 3, 269.90);

@@ -33,7 +33,7 @@ Na primeira execução o banco `data/academia.db` é criado com dados de exemplo
 
 | Perfil | Login | Senha |
 |---|---|---|
-| Instrutor | CREF `000001-G/RN` | `1234` |
+| Instrutor | CREF `1111` | `1234` |
 | Aluno | CPF `11111111111` | `1234` |
 
 ## 📁 Estrutura
